@@ -1,13 +1,16 @@
 name: hello
 
-on: 
-  workflow_dispatch:
+on:
+ workflow_dispatch:
+ 
+jobs:
+  say-hello:
+   runs-on: ubuntu-latest
 
-jobs: 
- say-hello:
-  runs-on: ubuntu-latest
-  steps:
- - name: say hello to everyone this side nishita
-   run: echo "hello nishita"
+   steps:
+     - name: hello this side nishita here
+       run: echo "hello nishitaa"
+ 
+   
    
 
